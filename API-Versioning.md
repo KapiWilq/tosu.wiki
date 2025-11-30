@@ -1,5 +1,3 @@
-# API Versioning
-
 Starting with tosu X.Y.Z, you can use different versions of v2 and Precise APIs to get more accurate data
 
 ## How to use
