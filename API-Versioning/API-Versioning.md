@@ -39,7 +39,72 @@ You can get a preview of how the data is structured in different version by simp
 
 ## Version History
 
-- Version 1
-    - Initial Version
-- Version 2
-    - Precise API: `keys` is now an array of keys
+### Version 1
+
+Initial version
+
+
+### Version 2
+
+#### Precise API
+
+`keys` is now an array of keys in both tourney and regular data:
+```ts
+interface KeyOverlayButton {
+    name: string;
+    isPressed: boolean;
+    count: number;
+}
+```
+
+Examples:
+- osu!catch in osu!(stable)
+```json
+{
+    "currentTime": 0,
+    "keys": [
+        {
+            "name": "L",
+            "isPressed": false,
+            "count": 0
+        },
+        {
+            "name": "R",
+            "isPressed": false,
+            "count": 0
+        },
+        {
+            "name": "D",
+            "isPressed": false,
+            "count": 0
+        }
+    ],
+    "hitErrors": [],
+    "tourney": []
+}
+```
+- osu!standard in osu!(lazer)
+```json
+{
+    "currentTime": 0,
+    "keys": [
+        {
+            "name": "B1",
+            "isPressed": false,
+            "count": 0
+        },
+        {
+            "name": "B2",
+            "isPressed": false,
+            "count": 0
+        },
+        {
+            "name": "B3",
+            "isPressed": false,
+            "count": 0
+        }
+    ],
+    "hitErrors": [],
+    "tourney": []
+}
+```
